@@ -1,0 +1,6 @@
+{
+  "name": "Strata Studio — AI Data Analyst Workbench",
+  "description": "Full-stack AI data analyst workbench featuring in-browser SQL execution, statistical hypothesis testing, anomaly detection, and Gemini-powered root-cause synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
